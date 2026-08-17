@@ -1,4 +1,4 @@
-\# Credit Card Fraud Detection - Pavithra's Contribution
+\# Credit Card Fraud Detection - MY Contribution
 
 
 
@@ -14,7 +14,7 @@ Fraud Detection with Full Data Validation Gate
 
 
 
-This repository contains Pavithra's machine learning contribution to the
+This repository contains my machine learning contribution to the
 
 Credit Card Fraud Detection MLOps project.
 
@@ -154,7 +154,7 @@ MLflow was used to track and compare the experiments for:
 
 ```text
 
-pavithra-fraud-detection/
+creditcard-fraud-detection/
 
 │
 
